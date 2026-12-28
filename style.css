@@ -175,13 +175,18 @@ main {
     left: 50%;
     z-index: 1;
     transform: translate(-50%, -50%);
-    background-color: cornflowerblue;
+    background-color: transparent;
 
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 2rem;
+    /* gap: 2rem; */
+}
+
+#song-info img {
+    height: 20rem;
+    width: 20rem;
 }
 
 /*👉#song-info .song-album {
