@@ -38,7 +38,8 @@ main {
     height: 100%;
     /* flex-grow: 1; */
 
-    background-color: cornflowerblue;
+    background: url('./assets/bg/sunflower_postMalone.jpg');
+    background-size: cover;
 }
 
 
@@ -100,7 +101,7 @@ main {
     flex-direction: column;
     padding: 1rem 0.75rem;
 
-    /* display: none; */
+    display: none;
 }
 
 #playlist .song {

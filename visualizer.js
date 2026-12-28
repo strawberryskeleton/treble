@@ -14,7 +14,7 @@ async function setup () {
     canvas.parent('visualizer')
     angleMode(DEGREES)
 
-    song = await loadSound('./assets/audio/gta_ringtone.mp3')
+    song = await loadSound('./assets/audio/sunflower_postMalone.mp3')
 
     // frameRate(30)
     fft = new p5.FFT()
